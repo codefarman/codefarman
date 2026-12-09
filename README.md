@@ -58,5 +58,10 @@ I build full-stack web applications, enterprise CRM platforms, and business auto
 
 ### GitHub Activity
 
-![Mohd Farman's GitHub stats](https://github-readme-stats.vercel.app/api?username=codefarman&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-languages/?username=codefarman&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444)
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=codefarman&theme=dark&hide_border=true&background=0d1117&ring=ef4444&fire=ef4444&currStreakLabel=ef4444" alt="Mohd Farman's GitHub Streak" />
+</p>
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codefarman&theme=github_dark" alt="Mohd Farman's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codefarman&theme=github_dark" alt="Top Languages" />
+</p>
